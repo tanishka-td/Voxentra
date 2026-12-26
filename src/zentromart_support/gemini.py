@@ -1,4 +1,7 @@
-"""Small Gemini API adapter used by the agent."""
+"Group 1: AI and intelligence"
+
+"""Small Gemini API adapter used by the agent.
+	Handles communication with the Gemini API."""
 
 from __future__ import annotations
 

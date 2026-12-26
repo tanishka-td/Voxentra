@@ -1,3 +1,5 @@
+"Group 3: Testing and evaluation"
+
 """Read legacy JSONL records and write readable JSON arrays."""
 
 from __future__ import annotations

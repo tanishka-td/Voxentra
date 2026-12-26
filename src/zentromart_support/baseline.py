@@ -1,4 +1,7 @@
-"""Prompt-only Step 1 baseline and practice-question runner."""
+"Group 3: Testing and evaluation"
+
+"""Prompt-only Step 1 baseline and practice-question runner.
+Runs an initial chatbot without document retrieval."""
 
 from __future__ import annotations
 

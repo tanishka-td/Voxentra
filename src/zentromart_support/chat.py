@@ -1,4 +1,7 @@
-"""Interactive text interface for the grounded single-turn agent."""
+"Group 3: Testing and evaluation"
+
+"""Interactive text interface for the grounded single-turn agent.
+Runs the grounded single-question chatbot, optionally printing the retrieved evidence as JSON."""
 
 from __future__ import annotations
 

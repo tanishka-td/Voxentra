@@ -1,4 +1,8 @@
-"""Single-turn, evidence-grounded text agent (Step 2)."""
+"Group 1: AI and intelligence"
+
+"""Single-turn, evidence-grounded text agent (Step 2).
+Connects document retrieval with Gemini to generate grounded answers."""
+
 
 from __future__ import annotations
 

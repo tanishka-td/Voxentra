@@ -1,4 +1,7 @@
-"""Gemini text embeddings used by hybrid evidence retrieval."""
+"Group 1: AI and intelligence"
+
+"""Gemini text embeddings used by hybrid evidence retrieval.
+Converts text into numerical representations of meaning for semantic search and retrieval."""
 
 from __future__ import annotations
 

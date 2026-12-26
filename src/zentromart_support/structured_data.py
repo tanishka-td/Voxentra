@@ -1,4 +1,7 @@
-"""Deterministic lookups and policy calculations over the capstone CSV data."""
+"Group 1: AI and intelligence"
+
+"""Deterministic lookups and policy calculations over the capstone CSV data.
+	Performs direct calculations and lookups using company data."""
 
 from __future__ import annotations
 

@@ -1,4 +1,7 @@
-"""Interactive multi-turn text interface for the support agent."""
+"Group 2: Conversations and voice"
+
+"""Interactive multi-turn text interface for the support agent.
+	Lets you interact with the agent through your terminal."""
 
 from __future__ import annotations
 

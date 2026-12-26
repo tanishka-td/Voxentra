@@ -1,4 +1,7 @@
-"""Thin loader for the supplied offline, identity-checked capstone tools."""
+"Group 2: Conversations and voice"
+
+"""Thin loader for the supplied offline, identity-checked capstone tools.
+Connects the application to the supplied order lookup and ticket creation tools."""
 
 from __future__ import annotations
 

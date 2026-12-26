@@ -1,4 +1,7 @@
-"""Evaluate retrieval quality against the practice set's gold evidence."""
+"Group 3: Testing and evaluation"
+
+"""Evaluate retrieval quality against the practice set's gold evidence.
+Tests how well your document search works."""
 
 from __future__ import annotations
 

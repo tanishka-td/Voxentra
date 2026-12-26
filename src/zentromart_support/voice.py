@@ -1,3 +1,5 @@
+"Group 2: Conversations and voice"
+
 """Gnani-only speech input/output wrapper for the conversation agent."""
 
 from __future__ import annotations

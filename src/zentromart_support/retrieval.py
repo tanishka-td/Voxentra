@@ -1,4 +1,7 @@
-"""Section-level BM25 retrieval for policy documents and product facts."""
+"Group 1: AI and intelligence"
+
+"""Section-level BM25 retrieval for policy documents and product facts.
+	Searches company documents using BM25 and embeddings."""
 
 from __future__ import annotations
 

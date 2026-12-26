@@ -1,4 +1,7 @@
-"""Conversation state, verification gate, deterministic handovers, and text replies."""
+"Group 2: Conversations and voice"
+
+"""Conversation state, verification gate, deterministic handovers, and text replies.
+	Manages conversations, customer verification and order-related actions."""
 
 from __future__ import annotations
 

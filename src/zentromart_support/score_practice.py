@@ -1,3 +1,5 @@
+"Group 3: Testing and evaluation"
+
 """Approximate practice-set scoring for generated JSONL answer records."""
 
 from __future__ import annotations
