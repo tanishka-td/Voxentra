@@ -32,7 +32,7 @@ Public repository: https://github.com/tanishka-td/Voxentra
 3. Create a local environment file and add your `GEMINI_API_KEY`:
 
    ```powershell
-   Copy-Item .env.example .env
+   Copy-Item .env
    ```
 
    Add `GNANI_API_KEY` to `.env` to use voice features. Keep both keys private.
