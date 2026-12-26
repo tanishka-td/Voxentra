@@ -1,17 +1,24 @@
-# ZentroMart VoiceOps support agent
+# Voxentra: ZentroMart VoiceOps support agent
 
-A staged implementation of the VoiceOps 2026 customer-support agent. It combines
-Gemini-based grounded responses, local policy and catalog data, identity-checked
-order tools, and Gnani speech recognition and synthesis.
+Voxentra is a staged implementation of the VoiceOps 2026 customer-support agent.
+It combines Gemini-based grounded responses, local policy and catalog data,
+identity-checked order tools, and Gnani speech recognition and synthesis.
 
-The capstone dataset is required locally for development. It is not included in
-this repository or in a submission package.
+I built it as the capstone for **From Tokens to Transformers**, the free
+GenAI x LLM certification course run by the Consulting & Analytics Club at IIT
+Guwahati. The capstone brief is the VoiceOps 2026 support-agent task, and the
+practice dataset ships with the course (`Capstone_Project_Dataset_FTTT_2026/`).
+
+It runs locally only. The capstone dataset is required for development and is
+not included in this repository or in a submission package, and the agent needs
+your own Gemini and Gnani API keys. There is no hosted demo.
 
 Public repository: https://github.com/tanishka-td/Voxentra
 
 ## Project folders
 
 - `src/zentromart_support/`: application code.
+- `demo_inputs/`: two short sample recordings for trying the voice batch runner.
 - `Capstone_Project_Dataset_FTTT_2026/`: local practice dataset; excluded from Git and submission.
 - `submission/`: report and sample outputs required for the submission; the demo video is still to be added.
 - `outputs/`: generated evaluation and voice results; recreated when evaluation commands run and excluded from Git.
